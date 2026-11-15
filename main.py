@@ -13,8 +13,8 @@ ROOT_FOLDER = "/Users/XXXX/Desktop/DATA" # <-- Change this to your DICOM root fo
 OUTPUT_FOLDER = "/Users/XXXX/Desktop/radtrainer_reports" # <-- Change this to your desired output folder path
 
 # Options to use a graphical folder selector
-USE_FOLDER_SELECTOR = False           # To select ROOT_FOLDER
-USE_OUTPUT_FOLDER_SELECTOR = False    # To select OUTPUT_FOLDER
+USE_FOLDER_SELECTOR = True           # To select ROOT_FOLDER
+USE_OUTPUT_FOLDER_SELECTOR = True    # To select OUTPUT_FOLDER
 
 if USE_FOLDER_SELECTOR:
     from folder_selector import select_folder
